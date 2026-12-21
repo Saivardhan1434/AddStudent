@@ -10,6 +10,11 @@ class AddStudent{
 	public String toString() {
 		return "AddStundent[rollNo="+rollNo+",name="+name+",branch="+branch+"]";
 	}
+
+	public void getDetails() {
+		// TODO Auto-generated method stub
+		
+	}
 	
 }
 public class Student {
